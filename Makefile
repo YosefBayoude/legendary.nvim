@@ -2,8 +2,8 @@
 .PHONY: lua-lsp-addon
 lsp-addon:
 	@mkdir -p vendor/addons/
-	@if test ! -d ./vendor/luassert-addon; then git clone git@github.com:LuaCATS/luassert.git ./vendor/addons/luassert-addon/; fi
-	@if test ! -d ./vendor/busted-addon; then git clone git@github.com:LuaCATS/busted.git ./vendor/addons/busted-addon/; fi
+	@if test ! -d ./vendor/luassert-addon; then git clone https://github.com/LuaCATS/luassert.git ./vendor/addons/luassert-addon/; fi
+	@if test ! -d ./vendor/busted-addon; then git clone https://github.com/LuaCATS/busted.git ./vendor/addons/busted-addon/; fi
 
 .PHONY: update-lsp-addon
 update-lsp-addon:
@@ -13,9 +13,9 @@ update-lsp-addon:
 .PHONY: ensure-test-deps
 ensure-test-deps:
 	@mkdir -p vendor
-	@if test ! -d ./vendor/plenary.nvim; then git clone git@github.com:nvim-lua/plenary.nvim.git ./vendor/plenary.nvim/; fi
-	@if test ! -d ./vendor/luassert; then git clone git@github.com:Olivine-Labs/luassert.git ./vendor/luassert/; fi
-	@if test ! -d ./vendor/sqlite; then git clone git@github.com:kkharji/sqlite.lua.git ./vendor/sqlite/; fi
+	@if test ! -d ./vendor/plenary.nvim; then git clone https://github.com/nvim-lua/plenary.nvim.git ./vendor/plenary.nvim/; fi
+	@if test ! -d ./vendor/luassert; then git clone https://github.com/Olivine-Labs/luassert.git ./vendor/luassert/; fi
+	@if test ! -d ./vendor/sqlite; then git clone https://github.com/kkharji/sqlite.lua.git ./vendor/sqlite/; fi
 
 .PHONY: update-test-deps
 update-test-deps: ensure-test-deps
@@ -26,8 +26,8 @@ update-test-deps: ensure-test-deps
 .PHONY: ensure-doc-deps
 ensure-doc-deps:
 	@mkdir -p vendor
-	@if test ! -d ./vendor/ts-vimdoc.nvim; then git clone  git@github.com:ibhagwan/ts-vimdoc.nvim.git ./vendor/ts-vimdoc.nvim/; fi
-	@if test ! -d ./vendor/nvim-treesitter; then git clone git@github.com:nvim-treesitter/nvim-treesitter.git ./vendor/nvim-treesitter/; fi
+	@if test ! -d ./vendor/ts-vimdoc.nvim; then git clone  https://github.com/ibhagwan/ts-vimdoc.nvim.git ./vendor/ts-vimdoc.nvim/; fi
+	@if test ! -d ./vendor/nvim-treesitter; then git clone https://github.com/nvim-treesitter/nvim-treesitter.git ./vendor/nvim-treesitter/; fi
 
 .PHONY: update-doc-deps
 update-doc-deps: ensure-doc-deps

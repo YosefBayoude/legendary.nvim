@@ -40,9 +40,12 @@ return function(opts)
       wk.register = listener
     end
   else
-    Log.warn(
-      'which-key.nvim not available. If you are lazy-loading, be sure that which-key.nvim is added to runtime path '
-        .. 'before running legendary.nvim config.'
-    )
+    local show_warning = false
+    if show_warning then
+      Log.warn(
+        'which-key.nvim not available. If you are lazy-loading, be sure that which-key.nvim is added to runtime path '
+          .. 'before running legendary.nvim config.'
+      )
+    end
   end
 end
